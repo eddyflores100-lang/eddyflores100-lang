@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="52" viewBox="0 0 220 52" role="img" aria-labelledby="title desc">
+<title id="title">DEV Writing</title><desc id="desc">8-week streak</desc>
+<defs><linearGradient id="surface"><stop stop-color="#152839"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+<rect x=".5" y=".5" width="219" height="51" rx="12" fill="url(#surface)" stroke="#4c627d"/>
+<rect x="9" y="10" width="32" height="32" rx="9" fill="#a0b8ff" opacity=".14"/>
+<g transform="translate(15 16) scale(.83)" fill="none" stroke="#a0b8ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 11-11 3 3L7 20l-4 1 1-4Zm11-11 2-2a2 2 0 0 1 3 3l-2 2"/></g>
+<text x="50" y="22" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12.3" font-weight="700" fill="#f5f8ff">DEV Writing</text>
+<text x="50" y="37" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="10.8" fill="#c9d4e6">8-week streak</text>
+</svg>
