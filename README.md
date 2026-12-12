@@ -31,9 +31,15 @@ I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in 
 [![TDK CLI Hall of Fame: 7 kyu, October 2026](https://img.shields.io/static/v1?label=TDK%20CLI%20HALL%20OF%20FAME&message=7%20KYU&color=087e92&labelColor=171e2b&style=for-the-badge)](https://github.com/tdk-landscape/tdk-cli-core/issues/602)
 [![143 merged GitHub pull requests as of December 12, 2026](https://img.shields.io/static/v1?label=MERGED%20PRs&message=143%20%C2%B7%20DEC%202026&color=1c5ca1&labelColor=171e2b&style=for-the-badge)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang)
 
+[![UseAgent: five contributions credited in release notes](https://img.shields.io/static/v1?label=USEAGENT&message=5%20RELEASE%20CREDITS&color=087e92&labelColor=171e2b&style=for-the-badge)](https://github.com/useagenthq/useagent/releases)
+[![Agent Skills Directory: contributor wall](https://img.shields.io/static/v1?label=AGENT%20SKILLS%20DIRECTORY&message=CONTRIBUTOR&color=7952b3&labelColor=171e2b&style=for-the-badge)](https://github.com/aniruddhaadak80/skills#-contributors-2)
+
 - **XERJ Corpus Hub** indexed [Universal Trust Adapter](https://hub.xerj.org/corpus/alicelabs-llc--universal-trust-adapter). DEV awarded **Hacktoberfest Completionist**, **Challenge Completion**, and an **8-week writing streak**.
 - **Flisk Hall of Fame and GitHub membership** follow [PR #951](https://github.com/flisk-sh/flisk/pull/951). Flisk issued an invitation to claim a numbered Founding Contributor badge; **No. 08 of 100** is self-reported from Discord because the public Hall of Fame does not show the assigned number.
 - **TDK CLI Hall of Fame** listed Eddy at **7 kyu** in October 2026.
+
+- **UseAgent** [credits five contributions in its release notes](https://github.com/useagenthq/useagent/releases), including an accessibility audit and a packaged-app smoke test.
+- **Agent Skills Directory** lists Eddy on its [contributors wall](https://github.com/aniruddhaadak80/skills#-contributors-2).
 
 ## Track record · December 2026
 
