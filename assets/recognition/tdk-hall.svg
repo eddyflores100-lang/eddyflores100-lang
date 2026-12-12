@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="52" viewBox="0 0 220 52" role="img" aria-labelledby="title desc">
+<title id="title">TDK CLI Hall of Fame</title><desc id="desc">7 kyu · October 2026</desc>
+<defs><linearGradient id="surface"><stop stop-color="#152839"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+<rect x=".5" y=".5" width="219" height="51" rx="12" fill="url(#surface)" stroke="#4c627d"/>
+<rect x="9" y="10" width="32" height="32" rx="9" fill="#71ddd2" opacity=".14"/>
+<g transform="translate(15 16) scale(.83)" fill="none" stroke="#71ddd2" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m9 14-2 7 5-2 5 2-2-7"/></g>
+<text x="50" y="22" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="12.3" font-weight="700" fill="#f5f8ff">TDK CLI Hall of Fame</text>
+<text x="50" y="37" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="10.8" fill="#c9d4e6">7 kyu · October 2026</text>
+</svg>
