@@ -22,29 +22,29 @@ I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in 
 ## Recognition
 
 <p align="center">
-  <a href="https://hub.xerj.org/contributors/eddyflores100-lang"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/xerj.svg" alt="XERJ Corpus Hub: Indexed contributor"></a>
-  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/hacktoberfest.svg" alt="Hacktoberfest 2026: Completionist"></a>
-  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/dev-challenge.svg" alt="DEV Hacktoberfest: Challenge completed"></a>
-  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/dev-writing.svg" alt="DEV Writing: 8-week streak"></a>
+  <a href="https://hub.xerj.org/contributors/eddyflores100-lang"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/xerj.svg" alt="XERJ Corpus Hub: Indexed contributor"></a>
+  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/hacktoberfest.svg" alt="Hacktoberfest 2026: Completionist"></a>
+  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dev-challenge.svg" alt="DEV Hacktoberfest: Challenge completed"></a>
+  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dev-writing.svg" alt="DEV Writing: 8-week streak"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/flisk-sh/flisk/issues/1799"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/flisk-hall.svg" alt="Flisk Hall of Fame: 7 kyu · 1 merged PR"></a>
-  <a href="https://github.com/flisk-sh/flisk/pull/951#issuecomment-6753332510"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/flisk-founding.svg" alt="Flisk Founding: No. 08 · self-reported"></a>
-  <a href="https://github.com/tdk-landscape/tdk-cli-core/issues/602"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/tdk-hall.svg" alt="TDK CLI Hall of Fame: 7 kyu · October 2026"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/merged-prs.svg" alt="GitHub contributions: 143 merged PRs · Dec 2026"></a>
+  <a href="https://github.com/flisk-sh/flisk/issues/1799"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/flisk-hall.svg" alt="Flisk Hall of Fame: 7 kyu · 1 merged PR"></a>
+  <a href="https://github.com/flisk-sh/flisk/pull/951#issuecomment-6753332510"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/flisk-founding.svg" alt="Flisk Founding: No. 08 · self-reported"></a>
+  <a href="https://github.com/tdk-landscape/tdk-cli-core/issues/602"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/tdk-hall.svg" alt="TDK CLI Hall of Fame: 7 kyu · October 2026"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg" alt="GitHub contributions: 143 merged PRs · Dec 2026"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/useagenthq/useagent/releases"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/useagent.svg" alt="UseAgent: 5 release credits"></a>
-  <a href="https://github.com/aniruddhaadak80/skills#-contributors-2"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/agent-skills.svg" alt="Agent Skills Directory: Contributors wall"></a>
-  <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/alethech.svg" alt="Alethech: curated listing in Awesome Agent Memory"></a>
-  <a href="https://github.com/floatpane/matcha/releases/tag/v1.1.0"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/matcha-release.svg" alt="Matcha: New contributor · v1.1.0"></a>
+  <a href="https://github.com/useagenthq/useagent/releases"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/useagent.svg" alt="UseAgent: 5 release credits"></a>
+  <a href="https://github.com/aniruddhaadak80/skills#-contributors-2"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/agent-skills.svg" alt="Agent Skills Directory: Contributors wall"></a>
+  <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/alethech.svg" alt="Alethech: curated listing in Awesome Agent Memory"></a>
+  <a href="https://github.com/floatpane/matcha/releases/tag/v1.1.0"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/matcha-release.svg" alt="Matcha: New contributor · v1.1.0"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/meetdino/dino/releases/tag/v0.1.10"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/dino-release.svg" alt="Dino: Release credit · v0.1.10"></a>
-  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="152" height="45" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-studio/uta-curated.svg" alt="UTA Trust API: Curated service listing"></a>
+  <a href="https://github.com/meetdino/dino/releases/tag/v0.1.10"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dino-release.svg" alt="Dino: Release credit · v0.1.10"></a>
+  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-curated.svg" alt="UTA Trust API: Curated service listing"></a>
 </p>
 
 - **XERJ Corpus Hub** indexed [Universal Trust Adapter](https://hub.xerj.org/corpus/alicelabs-llc--universal-trust-adapter). DEV awarded **Hacktoberfest Completionist**, **Challenge Completion**, and an **8-week writing streak**. [Original XERJ badge](https://hub.xerj.org/contributors/eddyflores100-lang/badge.svg).
