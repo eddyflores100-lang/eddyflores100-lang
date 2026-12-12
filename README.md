@@ -13,6 +13,12 @@ I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in 
 
 [**AliceLabs**](https://alicelabs.site) · [**DEV articles**](https://dev.to/edison_flores_6d2cd381b13) · [**Repository catalog**](https://github.com/eddyflores100-lang?tab=repositories)
 
+## See the work
+
+- **[Casa Huella](https://casa-huella-demo.eddyflores100.workers.dev/)** · Try a booking assistant with live availability and an English-language reception dashboard.
+- **[OpenSAM](https://opensam.us/)** · See how a public procurement dataset becomes a searchable tool.
+- **[Órbita](https://orbita.pages.dev/)** · Explore an interactive property tour and microsite prototype.
+
 ## Recognition
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/eddyflores100-lang/badge.svg)](https://hub.xerj.org/contributors/eddyflores100-lang)
@@ -35,7 +41,7 @@ I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in 
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
 - **Huella Trace Lab:** a separate observability prototype showing how a booking workflow behaves before and after date validation, with synthetic booking scenarios. [Read the DEV write-up](https://dev.to/edison_flores_6d2cd381b13/dos-prototipos-para-separar-una-demo-de-una-prueba-real-4992).
 
-## Start here
+## Project source and demos
 
 - **[MarketNow](https://github.com/eddyflores100-lang/marketnow)** · MCP catalog focused on agent trust. [Visit MarketNow](https://marketnow.site).
 - **[Universal Trust Adapter](https://github.com/alicelabs-llc/universal-trust-adapter)** · Portable agent credentials and conformance tooling.
