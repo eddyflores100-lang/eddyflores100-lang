@@ -3,7 +3,13 @@
 **Trust infrastructure for AI agents. Web products that take work off your plate.**  
 *Receipts, not vibes.*
 
-I build AI agents, booking and operations dashboards, and integrations between APIs and business tools. Founder of **AliceLabs LLC**, available for remote, project-based work.
+I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in three areas:
+
+- **Websites** · Build or redesign client websites, booking flows, and customer dashboards.
+- **AI agents** · Put an assistant to work on customer questions, appointments, or repetitive tasks, with a clear handoff to your team.
+- **Remote consulting** · Review an existing site or workflow, identify what is worth automating, and turn it into a practical implementation plan.
+
+**Have a project in mind?** [Tell AliceLabs what you need](https://alicelabs.site).
 
 [**AliceLabs**](https://alicelabs.site) · [**DEV articles**](https://dev.to/edison_flores_6d2cd381b13) · [**Repository catalog**](https://github.com/eddyflores100-lang?tab=repositories)
 
@@ -60,4 +66,4 @@ I build AI agents, booking and operations dashboards, and integrations between A
 
 ---
 
-**En español:** Soy fundador de AliceLabs LLC. Desarrollo aplicaciones web, automatizaciones y agentes para equipos que quieren reducir trabajo manual. Trabajo por proyecto y en remoto. [Contacto en AliceLabs](https://alicelabs.site).
+**En español:** Diseño y desarrollo páginas web, implemento agentes de IA y doy consultoría remota de automatización. Trabajo por proyecto con AliceLabs LLC. [Cuéntame qué necesitas](https://alicelabs.site).
