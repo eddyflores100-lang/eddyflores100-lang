@@ -21,24 +21,13 @@ I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in 
 
 ## Recognition
 
-[![XERJ Corpus Hub: Indexed contributor](assets/recognition-polished/xerj.svg)](https://hub.xerj.org/contributors/eddyflores100-lang)
-[![Hacktoberfest 2026: Completionist](assets/recognition-polished/hacktoberfest.svg)](https://dev.to/edison_flores_6d2cd381b13)
-[![DEV Hacktoberfest: Challenge completed](assets/recognition-polished/dev-challenge.svg)](https://dev.to/edison_flores_6d2cd381b13)
+[![XERJ Corpus Hub: Indexed contributor](assets/recognition-engraved/xerj.svg)](https://hub.xerj.org/contributors/eddyflores100-lang) [![Hacktoberfest 2026: Completionist](assets/recognition-engraved/hacktoberfest.svg)](https://dev.to/edison_flores_6d2cd381b13) [![DEV Hacktoberfest: Challenge completed](assets/recognition-engraved/dev-challenge.svg)](https://dev.to/edison_flores_6d2cd381b13) [![DEV Writing: 8-week streak](assets/recognition-engraved/dev-writing.svg)](https://dev.to/edison_flores_6d2cd381b13)
 
-[![DEV Writing: 8-week streak](assets/recognition-polished/dev-writing.svg)](https://dev.to/edison_flores_6d2cd381b13)
-[![Flisk Hall of Fame: 7 kyu · 1 merged PR](assets/recognition-polished/flisk-hall.svg)](https://github.com/flisk-sh/flisk/issues/1799)
-[![Flisk Founding: No. 08 · self-reported](assets/recognition-polished/flisk-founding.svg)](https://github.com/flisk-sh/flisk/pull/951#issuecomment-6753332510)
+[![Flisk Hall of Fame: 7 kyu · 1 merged PR](assets/recognition-engraved/flisk-hall.svg)](https://github.com/flisk-sh/flisk/issues/1799) [![Flisk Founding: No. 08 · self-reported](assets/recognition-engraved/flisk-founding.svg)](https://github.com/flisk-sh/flisk/pull/951#issuecomment-6753332510) [![TDK CLI Hall of Fame: 7 kyu · October 2026](assets/recognition-engraved/tdk-hall.svg)](https://github.com/tdk-landscape/tdk-cli-core/issues/602) [![GitHub contributions: 143 merged PRs · Dec 2026](assets/recognition-engraved/merged-prs.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang)
 
-[![TDK CLI Hall of Fame: 7 kyu · October 2026](assets/recognition-polished/tdk-hall.svg)](https://github.com/tdk-landscape/tdk-cli-core/issues/602)
-[![GitHub contributions: 143 merged PRs · Dec 2026](assets/recognition-polished/merged-prs.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang)
-[![UseAgent: 5 release credits](assets/recognition-polished/useagent.svg)](https://github.com/useagenthq/useagent/releases)
+[![UseAgent: 5 release credits](assets/recognition-engraved/useagent.svg)](https://github.com/useagenthq/useagent/releases) [![Agent Skills Directory: Contributors wall](assets/recognition-engraved/agent-skills.svg)](https://github.com/aniruddhaadak80/skills#-contributors-2) [![Alethech: curated listing in Awesome Agent Memory](assets/recognition-engraved/alethech.svg)](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source) [![Matcha: New contributor · v1.1.0](assets/recognition-engraved/matcha-release.svg)](https://github.com/floatpane/matcha/releases/tag/v1.1.0)
 
-[![Agent Skills Directory: Contributors wall](assets/recognition-polished/agent-skills.svg)](https://github.com/aniruddhaadak80/skills#-contributors-2)
-[![Alethech: curated listing in Awesome Agent Memory](assets/recognition-polished/alethech.svg)](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source)
-[![Matcha: New contributor · v1.1.0](assets/recognition-polished/matcha-release.svg)](https://github.com/floatpane/matcha/releases/tag/v1.1.0)
-
-[![Dino: Release credit · v0.1.10](assets/recognition-polished/dino-release.svg)](https://github.com/meetdino/dino/releases/tag/v0.1.10)
-[![UTA Trust API: Curated service listing](assets/recognition-polished/uta-curated.svg)](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md)
+[![Dino: Release credit · v0.1.10](assets/recognition-engraved/dino-release.svg)](https://github.com/meetdino/dino/releases/tag/v0.1.10) [![UTA Trust API: Curated service listing](assets/recognition-engraved/uta-curated.svg)](https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md)
 
 - **XERJ Corpus Hub** indexed [Universal Trust Adapter](https://hub.xerj.org/corpus/alicelabs-llc--universal-trust-adapter). DEV awarded **Hacktoberfest Completionist**, **Challenge Completion**, and an **8-week writing streak**. [Original XERJ badge](https://hub.xerj.org/contributors/eddyflores100-lang/badge.svg).
 - **Flisk Hall of Fame and GitHub membership** follow [PR #951](https://github.com/flisk-sh/flisk/pull/951). Flisk issued an invitation to claim a numbered Founding Contributor badge; **No. 08 of 100** is self-reported from Discord because the public Hall of Fame does not show the assigned number.
