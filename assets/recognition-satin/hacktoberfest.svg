@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 45" width="152" height="45" role="img" aria-labelledby="t d">
+<title id="t">Hacktoberfest</title><desc id="d">2026 Completionist</desc>
+<defs>
+<linearGradient id="alloy" x1=".05" x2=".94" y1="0" y2="1">
+<stop stop-color="#fbefd7"/><stop offset=".23" stop-color="#c1a46e"/><stop offset=".46" stop-color="#fbefd7"/><stop offset=".64" stop-color="#c1a46e"/><stop offset="1" stop-color="#c1a46e"/>
+</linearGradient>
+<linearGradient id="bevel" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fbefd7"/><stop offset=".3" stop-color="#7b613c"/><stop offset=".76" stop-color="#c1a46e"/><stop offset="1" stop-color="#382a17"/></linearGradient>
+<linearGradient id="glint"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="brush" width="19" height="3" patternUnits="userSpaceOnUse"><path d="M0 .55h11m2 1.9h6" stroke="#fff" stroke-width=".35" opacity=".16"/><path d="M2 1.4h9m2 .2h5" stroke="#382a17" stroke-width=".28" opacity=".1"/></pattern>
+<clipPath id="cut"><path d="M7 2.2h137l5.6 5.6v27.7l-5.6 5.6H7l-5-5.6V7.8Z"/></clipPath>
+</defs>
+<style>@keyframes gleam{0%,73%{transform:translateX(0);opacity:0}75%{opacity:.53}86%{transform:translateX(224px);opacity:.47}88%,100%{transform:translateX(228px);opacity:0}}.light{opacity:0;animation:gleam 11s 0.89s infinite}@media(prefers-reduced-motion:reduce){.light{animation:none;opacity:0}}</style>
+<path d="M7 2h138l6 6v28l-6 6H7l-6-6V8Z" fill="#111827" opacity=".45" transform="translate(0 1)"/>
+<path d="M7 .7h138l6.2 6.2v29.2l-6.2 6.2H7L.8 36.1V6.9Z" fill="url(#bevel)" stroke="#382a17" stroke-width=".65"/>
+<g clip-path="url(#cut)">
+<rect width="152" height="43" fill="url(#alloy)"/>
+<rect width="152" height="43" fill="url(#brush)"/>
+<path d="M8 3h135l5.5 5.5v26l-5.5 5H8l-5-5v-26Z" fill="none" stroke="#fbefd7" stroke-width=".7" opacity=".7"/>
+<path d="M9 38.7h133m6-4V10" fill="none" stroke="#7b613c" stroke-width=".55" opacity=".6"/>
+<g class="light"><path d="M-63-4h44l-22 50h-44Z" fill="url(#glint)"/></g>
+</g>
+<path d="M16 11h9l6 6v8l-6 6h-9l-6-6v-8Z" fill="#7b613c" fill-opacity=".14" stroke="#fbefd7" stroke-width=".65"/>
+<path d="M15 10.5h9l6 6v8l-6 6h-9l-6-6v-8Z" fill="none" stroke="#382a17" stroke-opacity=".58" stroke-width=".65"/>
+<g transform="translate(13.4 14.3) scale(.52)" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/><circle cx="12" cy="12" r="2"/></g>
+<g transform="translate(13.1 13.85) scale(.52)" fill="none" stroke="#382a17" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/><circle cx="12" cy="12" r="2"/></g>
+<path d="M36 10v22" stroke="#7b613c" opacity=".67" stroke-width=".55"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="9.7" font-weight="750">
+<text x="41" y="17.8" fill="#fff" opacity=".64">Hacktoberfest</text><text x="41" y="17.15" fill="#382a17">Hacktoberfest</text>
+</g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="8.25" font-weight="600">
+<text x="41" y="29.4" fill="#fff" opacity=".52">2026 Completionist</text><text x="41" y="28.85" fill="#382a17">2026 Completionist</text>
+</g>
+</svg>
