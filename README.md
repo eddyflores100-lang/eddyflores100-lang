@@ -18,22 +18,6 @@ I founded **AliceLabs LLC** to build products of our own and engineer new system
 
 [**AliceLabs**](https://alicelabs.site) · [**Company repositories**](https://github.com/alicelabs-llc?tab=repositories) · [**My repositories**](https://github.com/eddyflores100-lang?tab=repositories) · [**DEV articles**](https://dev.to/edison_flores_6d2cd381b13)
 
-## Portfolio | Portafolio
-
-Selected work for website, e-commerce, automation, data, and creative technology projects. Storefronts, independent demos, and source code are labeled separately.
-
-| Project | What to look at | Links |
-| --- | --- | --- |
-| **Equastore** | Responsive LATAM storefront, catalog, and checkout interface | [Storefront](https://www.equastore.com/) · [Source](https://github.com/eddyflores100-lang/equastore-v2) |
-| **SG Turismo / SantyTravel** | Tourism site with routes, vehicle gallery, and contact flow | [Public source](https://github.com/eddyflores100-lang/sg-turismo) |
-| **Casa Huella** | Independent booking demo: availability, room selection, and confirmation | [Interactive demo](https://casa-huella-demo.eddyflores100.workers.dev/) |
-| **Vigía ML** | Browser-based forecasting, anomaly detection, and dashboards using simulated telemetry | [Source](https://github.com/alicelabs-llc/vigia-ml) · [Demo](https://alicelabs-llc.github.io/vigia-ml/) |
-| **MarketNow & UTA** | Agent verification, scoped credentials, and audit infrastructure | [Product site](https://www.marketnow.site/) · [UTA source](https://github.com/alicelabs-llc/universal-trust-adapter) |
-| **OpenSAM** | Public procurement search, scoring, and reporting | [Public source](https://github.com/alicelabs-llc/OpenSAM) |
-| **Alice City & Emma Care Studio** | Interactive browser game and voice-controlled scene builder | [Alice City case study](https://contra.com/p/AOEPrbY2-alice-city-interactive-agent-world-prototype) · [Emma Care Studio case study](https://contra.com/p/3qgMbFLM-emma-care-studio-voice-controlled-pet-care-game-nextjs-16) |
-| **BernAudio & Órbita** | Web audio analysis and acoustic simulation; interactive 3D property tours | [BernAudio case study](https://contra.com/p/semOmeE7-bern-audio-browser-live-sound-measurement-and-subwoofer-sim) · [Órbita source](https://github.com/eddyflores100-lang/Orbita) |
-| **VoxTutor** | Voice-first conversational tutoring with session history and progress tracking | [Public source](https://github.com/eddyflores100-lang/alicelabs-voxtutor) |
-
 ## Recognition
 
 <h3 align="center">AliceLabs projects</h3>
