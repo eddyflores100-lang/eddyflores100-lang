@@ -23,13 +23,13 @@ I founded **AliceLabs LLC** to build products of our own and engineer new system
 <h3 align="center">AliceLabs projects</h3>
 
 <p align="center">
-  <a href="https://github.com/NOSAI-Federation/agent-governance-vocabulary/pull/203"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-nosai.svg?v=plaque-2" alt="UTA: ATC/1.0 mapping merged in NOSAI"></a>
-  <a href="https://github.com/roicort/awesome-govtech/pull/3"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/opensam-govtech.svg?v=plaque-2" alt="OpenSAM: listed in Awesome GovTech"></a>
+  <a href="https://github.com/NOSAI-Federation/agent-governance-vocabulary/pull/203"><img width="224" height="44" src="assets/recognition-fastened/uta-nosai-light-224.svg" alt="UTA: ATC/1.0 mapping merged in NOSAI"></a>
+  <a href="https://github.com/roicort/awesome-govtech/pull/3"><img width="224" height="44" src="assets/recognition-fastened/opensam-govtech-light-224.svg" alt="OpenSAM: listed in Awesome GovTech"></a>
   <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/alethech.svg?v=wide-1" alt="Alethech: listed in two curated directories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-curated.svg?v=plaque-2" alt="UTA Trust API: Curated service listing"></a>
+  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="224" height="44" src="assets/recognition-fastened/uta-curated-light-224.svg" alt="UTA Trust API: Curated service listing"></a>
   <a href="https://hub.xerj.org/contributors/eddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/xerj.svg?v=wide-1" alt="XERJ Corpus Hub: Indexed contributor"></a>
 </p>
 
