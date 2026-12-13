@@ -40,6 +40,7 @@ I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in 
   <a href="https://github.com/aniruddhaadak80/skills#-contributors-2"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/agent-skills.svg" alt="Agent Skills Directory: Contributors wall"></a>
   <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/alethech.svg" alt="Alethech: curated listing in Awesome Agent Memory"></a>
   <a href="https://github.com/floatpane/matcha/releases/tag/v1.1.0"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/matcha-release.svg" alt="Matcha: New contributor · v1.1.0"></a>
+  <a href="https://github.com/NOSAI-Federation"><img width="160" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/nosai-federation.svg" alt="NOSAI Federation: GitHub organization member"></a>
 </p>
 
 <p align="center">
@@ -56,6 +57,7 @@ I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in 
 - **Alethech** was included in [Awesome Agent Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory); this is a curated project listing, not an award.
 
 - **Matcha** credits Eddy as a new contributor in [v1.1.0](https://github.com/floatpane/matcha/releases/tag/v1.1.0).
+- **NOSAI Federation**: Member of the [GitHub organization](https://github.com/NOSAI-Federation).
 - **Dino** credits Eddy in [v0.1.10](https://github.com/meetdino/dino/releases/tag/v0.1.10).
 - **UTA Trust API** was accepted into [Awesome Agent Native Services](https://github.com/haoruilee/awesome-agent-native-services/pull/229), a curated listing rather than a prize.
 
