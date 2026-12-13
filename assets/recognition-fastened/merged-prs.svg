@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="44" viewBox="0 0 152 42" role="img" aria-labelledby="t d"><title id="t">GitHub</title><desc id="d">143 merged PRs</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="44" viewBox="0 0 152 42" role="img" aria-labelledby="t d"><title id="t">GitHub</title><desc id="d">144 merged PRs</desc>
 <defs><clipPath id="case"><path d="M5 .5h142l4.6 5.6v29.8l-4.6 5.2H5L.4 36V6.2Z"/></clipPath>
 <linearGradient id="glint"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <style>@keyframes gleam{0%,69%{transform:translateX(0);opacity:0}71%{opacity:.56}84%{transform:translateX(221px);opacity:.5}87%,100%{transform:translateX(232px);opacity:0}}.light{opacity:0;animation:gleam 10s 0.00s infinite}@media(prefers-reduced-motion:reduce){.light{animation:none;opacity:0}}</style>
@@ -9,8 +9,8 @@
 <g font-family="system-ui,Segoe UI,Arial,sans-serif">
 <text x="36.5" y="17.7" fill="#141214" stroke="#141214" stroke-width=".36" font-weight="750" font-size="9.85">GitHub</text>
 <text x="36.5" y="17.1" fill="#f9f7f2" font-weight="750" font-size="9.85">GitHub</text>
-<text x="36.5" y="29.4" fill="#151216" stroke="#151216" stroke-width=".33" font-weight="560" font-size="8.45">143 merged PRs</text>
-<text x="36.5" y="28.9" fill="#e6edf1" font-weight="560" font-size="8.45">143 merged PRs</text>
+<text x="36.5" y="29.4" fill="#151216" stroke="#151216" stroke-width=".33" font-weight="560" font-size="8.45">144 merged PRs</text>
+<text x="36.5" y="28.9" fill="#e6edf1" font-weight="560" font-size="8.45">144 merged PRs</text>
 </g>
 <defs><radialGradient id="screwHead" cx=".31" cy=".29" r=".75"><stop stop-color="#faf5e4"/><stop offset=".36" stop-color="#bac3c5"/><stop offset=".69" stop-color="#687479"/><stop offset="1" stop-color="#212930"/></radialGradient></defs>
 <g aria-hidden="true">
