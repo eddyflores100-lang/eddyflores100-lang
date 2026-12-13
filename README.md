@@ -1,36 +1,34 @@
 # Eddy Flores · AliceLabs LLC
 
-**Trust infrastructure for AI agents. Web products that take work off your plate.**  
-*Receipts, not vibes.*
+**Software engineering, AI systems, and digital product development.**
 
-I’m the founder of **AliceLabs LLC**. I take on remote, project-based work in three areas:
+I founded **AliceLabs LLC** to build products of our own and engineer new systems for clients. Our work spans AI infrastructure, applications, data, commerce, and interactive media.
 
-- **Websites** · Build or redesign client websites, booking flows, and customer dashboards.
-- **AI agents** · Put an assistant to work on customer questions, appointments, or repetitive tasks, with a clear handoff to your team.
-- **Remote consulting** · Review an existing site or workflow, identify what is worth automating, and turn it into a practical implementation plan.
+## What we build
+
+- **AI agents, automation & integrations** · Voice and chat assistants, workflow orchestration, APIs, webhooks, and MCP integrations. See [VoxTutor](https://github.com/eddyflores100-lang/alicelabs-voxtutor) and [Recall MCP](https://github.com/eddyflores100-lang/recall-mcp).
+- **Agent trust, security & verification** · Signed records, agent authority, verifiable memory, and identity-verification tools. See [Universal Trust Adapter](https://github.com/alicelabs-llc/universal-trust-adapter), [Alethech](https://github.com/eddyflores100-lang/alethech), and [VRFKYC](https://github.com/eddyflores100-lang/vrfkyc).
+- **Developer platforms & open-source tooling** · AI-assisted coding workspaces, SDKs, command-line tools, and conformance tests. See [AliceLabs Core](https://github.com/eddyflores100-lang/alicelabs-core).
+- **Web apps, design & commerce** · Responsive websites, product interfaces, booking systems, dashboards, storefronts, and catalog integrations. See [Equastore](https://github.com/eddyflores100-lang/equastore-v2) and the [Casa Huella demo](https://casa-huella-demo.eddyflores100.workers.dev/).
+- **Data products, applied ML & industry tools** · Public procurement discovery, legal information tools, and industrial telemetry analysis. See [OpenSAM](https://github.com/alicelabs-llc/OpenSAM), [LegalIA](https://github.com/alicelabs-llc/LegalIA), and [Vigía ML](https://github.com/alicelabs-llc/vigia-ml).
+- **Audio, 3D & interactive media** · In-browser audio measurement and simulation, music software, interactive tours, and property microsites. See [BernAudio](https://github.com/eddyflores100-lang/bernaudio), [MelodIA Studio](https://github.com/eddyflores100-lang/melodia-studio), and [Órbita](https://github.com/eddyflores100-lang/Orbita).
 
 **Have a project in mind?** [Tell AliceLabs what you need](https://alicelabs.site).
 
-[**AliceLabs**](https://alicelabs.site) · [**DEV articles**](https://dev.to/edison_flores_6d2cd381b13) · [**Repository catalog**](https://github.com/eddyflores100-lang?tab=repositories)
-
-## See the work
-
-- **[Casa Huella](https://casa-huella-demo.eddyflores100.workers.dev/)** · Try a booking assistant with live availability and an English-language reception dashboard.
-- **[OpenSAM](https://opensam.us/)** · See how a public procurement dataset becomes a searchable tool.
-- **[Órbita](https://orbita.pages.dev/)** · Explore an interactive property tour and microsite prototype.
+[**AliceLabs**](https://alicelabs.site) · [**Company repositories**](https://github.com/alicelabs-llc?tab=repositories) · [**My repositories**](https://github.com/eddyflores100-lang?tab=repositories) · [**DEV articles**](https://dev.to/edison_flores_6d2cd381b13)
 
 ## Recognition
 
 <h3 align="center">AliceLabs projects</h3>
 
 <p align="center">
-  <a href="https://github.com/NOSAI-Federation/agent-governance-vocabulary/pull/203"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-nosai.svg?v=wide-1" alt="UTA: ATC/1.0 mapping merged in NOSAI"></a>
-  <a href="https://github.com/roicort/awesome-govtech/pull/3"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/opensam-govtech.svg?v=wide-1" alt="OpenSAM: listed in Awesome GovTech"></a>
+  <a href="https://github.com/NOSAI-Federation/agent-governance-vocabulary/pull/203"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-nosai.svg?v=plaque-2" alt="UTA: ATC/1.0 mapping merged in NOSAI"></a>
+  <a href="https://github.com/roicort/awesome-govtech/pull/3"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/opensam-govtech.svg?v=plaque-2" alt="OpenSAM: listed in Awesome GovTech"></a>
   <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/alethech.svg?v=wide-1" alt="Alethech: listed in two curated directories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-curated.svg?v=wide-1" alt="UTA Trust API: Curated service listing"></a>
+  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-curated.svg?v=plaque-2" alt="UTA Trust API: Curated service listing"></a>
   <a href="https://hub.xerj.org/contributors/eddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/xerj.svg?v=wide-1" alt="XERJ Corpus Hub: Indexed contributor"></a>
 </p>
 
