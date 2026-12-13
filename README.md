@@ -2,7 +2,7 @@
 
 **Software engineering, AI systems, and digital product development.**
 
-I founded **AliceLabs LLC** to build products of our own and engineer new systems for clients. Our work spans AI infrastructure, applications, data, commerce, and interactive media.
+I founded **AliceLabs LLC** to build products of our own and engineer new systems for clients. Our work spans AI infrastructure, machine learning, applications, data, commerce, and interactive media.
 
 ## What we build
 
@@ -10,7 +10,8 @@ I founded **AliceLabs LLC** to build products of our own and engineer new system
 - **Agent trust, security & verification** · Signed records, agent authority, verifiable memory, and identity-verification tools. See [Universal Trust Adapter](https://github.com/alicelabs-llc/universal-trust-adapter), [Alethech](https://github.com/eddyflores100-lang/alethech), and [VRFKYC](https://github.com/eddyflores100-lang/vrfkyc).
 - **Developer platforms & open-source tooling** · AI-assisted coding workspaces, SDKs, command-line tools, and conformance tests. See [AliceLabs Core](https://github.com/eddyflores100-lang/alicelabs-core).
 - **Web apps, design & commerce** · Responsive websites, product interfaces, booking systems, dashboards, storefronts, and catalog integrations. See [Equastore](https://github.com/eddyflores100-lang/equastore-v2) and the [Casa Huella demo](https://casa-huella-demo.eddyflores100.workers.dev/).
-- **Data products, applied ML & industry tools** · Public procurement discovery, legal information tools, and industrial telemetry analysis. See [OpenSAM](https://github.com/alicelabs-llc/OpenSAM), [LegalIA](https://github.com/alicelabs-llc/LegalIA), and [Vigía ML](https://github.com/alicelabs-llc/vigia-ml).
+- **Machine Learning & predictive analytics** · Time-series forecasting, anomaly detection, and fault classification. [Vigía ML](https://github.com/alicelabs-llc/vigia-ml) demonstrates all three in the browser with TensorFlow.js and simulated gas-well telemetry.
+- **Data products & industry tools** · Public procurement discovery, scoring, and legal information tools. See [OpenSAM](https://github.com/alicelabs-llc/OpenSAM) and [LegalIA](https://github.com/alicelabs-llc/LegalIA).
 - **Audio, 3D & interactive media** · In-browser audio measurement and simulation, music software, interactive tours, and property microsites. See [BernAudio](https://github.com/eddyflores100-lang/bernaudio), [MelodIA Studio](https://github.com/eddyflores100-lang/melodia-studio), and [Órbita](https://github.com/eddyflores100-lang/Orbita).
 
 **Have a project in mind?** [Tell AliceLabs what you need](https://alicelabs.site).
