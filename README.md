@@ -1,8 +1,21 @@
-# Eddy Flores · AliceLabs LLC
+# Edison Flores · AliceLabs LLC
 
-**Software engineering, AI systems, and digital product development.**
+**Build the agent. Connect the workflow. Verify the result.**
 
-I founded **AliceLabs LLC** to build products of our own and engineer new systems for clients. Our work spans AI infrastructure, machine learning, applications, data, commerce, and interactive media.
+I’m the founder of **AliceLabs LLC**. I build software that turns messy inputs into useful workflows: finding opportunities in public data, automating real work, and making AI-agent actions easier to check.
+
+[Explore AliceLabs](https://alicelabs.site) · [Browse my repos](https://github.com/eddyflores100-lang?tab=repositories) · [Explore company repos](https://github.com/orgs/alicelabs-llc/repositories) · [Read on DEV](https://dev.to/edison_flores_6d2cd381b13)
+
+## Start here
+
+| If you want to… | Try | What you can inspect |
+| --- | --- | --- |
+| Check an agent’s signed evidence | [Universal Trust Adapter](https://github.com/alicelabs-llc/universal-trust-adapter) | Public specifications, conformance vectors, and a [reproducible attribution case](https://github.com/orgs/NOSAI-Federation/discussions/14#discussioncomment-20407747) |
+| Make sense of a federal solicitation | [OpenSAM](https://github.com/alicelabs-llc/OpenSAM) | A local demo using sample notices, with no API key required |
+| Check links in ecommerce research | [ProdIntel](https://github.com/alicelabs-llc/Scraper) | A no-key source checker and a local example for comparing two domains |
+| Explore time-series ML in the browser | [Vigía ML](https://github.com/alicelabs-llc/vigia-ml) | Forecasts, anomaly detection and fault classification on simulated telemetry |
+
+If a project is useful, star **that repo** to find it again, open an issue with a reproducible example, or send a PR. For client work, [contact AliceLabs](https://alicelabs.site) to coordinate asynchronously.
 
 ## What we build
 
@@ -13,10 +26,6 @@ I founded **AliceLabs LLC** to build products of our own and engineer new system
 - **Machine Learning & predictive analytics** · Time-series forecasting, anomaly detection, and fault classification. [Vigía ML](https://github.com/alicelabs-llc/vigia-ml) demonstrates all three in the browser with TensorFlow.js and simulated gas-well telemetry.
 - **Data products & industry tools** · Public procurement discovery, scoring, and legal information tools. See [OpenSAM](https://github.com/alicelabs-llc/OpenSAM) and [LegalIA](https://github.com/alicelabs-llc/LegalIA).
 - **Audio, 3D & interactive media** · In-browser audio measurement and simulation, music software, interactive tours, and property microsites. See [BernAudio](https://github.com/eddyflores100-lang/bernaudio), [MelodIA Studio](https://github.com/eddyflores100-lang/melodia-studio), and [Órbita](https://github.com/eddyflores100-lang/Orbita).
-
-**Have a project in mind?** [Tell AliceLabs what you need](https://alicelabs.site).
-
-[**AliceLabs**](https://alicelabs.site) · [**Company repositories**](https://github.com/alicelabs-llc?tab=repositories) · [**My repositories**](https://github.com/eddyflores100-lang?tab=repositories) · [**DEV articles**](https://dev.to/edison_flores_6d2cd381b13)
 
 ## Recognition
 
