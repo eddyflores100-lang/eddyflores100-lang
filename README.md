@@ -56,6 +56,10 @@ If a project is useful, star **that repo** to find it again, open an issue with 
   <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=icons-2" alt="GitHub contributions: 144 merged PRs · Dec 2026"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/erkamyaman/rust-anything/commits?author=eddyflores100-lang"><img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/eddyflores100-lang/badge.svg" alt="Rust Anything: Contributor"></a>
+</p>
+
 <h3 align="center">Release credits and DEV milestones</h3>
 
 <p align="center">
