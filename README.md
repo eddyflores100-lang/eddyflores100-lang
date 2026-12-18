@@ -91,6 +91,14 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
 - **Huella Trace Lab:** a separate observability prototype showing how a booking workflow behaves before and after date validation, with synthetic booking scenarios. [Read the DEV write-up](https://dev.to/edison_flores_6d2cd381b13/dos-prototipos-para-separar-una-demo-de-una-prueba-real-4992).
 
+### Recent upstream contributions
+
+- **Lens x402 — merged:** [#832](https://github.com/Divinity-Labs/Lens/pull/832) unified paid-route rules and cache policy; [#833](https://github.com/Divinity-Labs/Lens/pull/833) added API key, payment and network options to the TypeScript client.
+- **Kamu CLI — incorporated upstream:** The JCS canonicalization change proposed in [#1777](https://github.com/kamu-data/kamu-cli/pull/1777) shipped through [#1796](https://github.com/kamu-data/kamu-cli/pull/1796), with AliceLabs LLC credited as commit author.
+- **Prism Platform — merged:** [#554](https://github.com/NovaCode37/Prism-platform/pull/554) added tests for six scan-result endpoints, including access control.
+- **ed25519-cli — under review:** [Published a joint test report](https://codeberg.org/illiliti/ed25519-cli/pulls/1#issuecomment-30145862) for two Codeberg PRs. Three runs confirmed signing and verification with a 32-byte test key; an optimized GCC build issue remains open.
+- **Gaia-X Compliance Wizard — under review:** [!235](https://gitlab.com/gaia-x/lab/wizards/compliance-wizard/-/merge_requests/235) proposes documentation for HSM-backed signing. The CLA bot recorded its approval; maintainer approval and merge are still pending.
+
 ## Project source and demos
 
 - **[MarketNow](https://github.com/eddyflores100-lang/marketnow)** · MCP catalog focused on agent trust. [Visit MarketNow](https://marketnow.site).
