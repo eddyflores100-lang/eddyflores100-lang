@@ -97,6 +97,10 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ### Recent upstream contributions
 
+- **Chain-Love — catalog listing:** [#4483](https://github.com/Chain-Love/chain-love/pull/4483) added AliceLabs as a listed provider and UTA Trust API to the security catalog.
+- **tenv — merged:** [#642](https://github.com/tofuutils/tenv/pull/642) added the project's live OpenSSF Best Practices badge to its README.
+- **HostUndo — merged:** [#9](https://github.com/Chandan-yad/hostundo/pull/9) added a collector for selected Linux kernel settings.
+- **Panya Charge — merged:** [#55](https://github.com/CTM-Labs/panya-charge-oss/pull/55) improved contrast for secondary text and error messages.
 - **Lens x402 — merged:** [#832](https://github.com/Divinity-Labs/Lens/pull/832) unified paid-route rules and cache policy; [#833](https://github.com/Divinity-Labs/Lens/pull/833) added API key, payment and network options to the TypeScript client.
 - **Kamu CLI — incorporated upstream:** The JCS canonicalization change proposed in [#1777](https://github.com/kamu-data/kamu-cli/pull/1777) shipped through [#1796](https://github.com/kamu-data/kamu-cli/pull/1796), with AliceLabs LLC credited as commit author.
 - **Prism Platform — merged:** [#554](https://github.com/NovaCode37/Prism-platform/pull/554) added tests for six scan-result endpoints, including access control.
