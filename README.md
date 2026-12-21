@@ -57,7 +57,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 </p>
 
 <p align="center">
-  <a href="https://github.com/erkamyaman/rust-anything/commits?author=eddyflores100-lang"><img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/eddyflores100-lang/badge.svg" alt="Rust Anything: Contributor"></a>
+  <a href="https://github.com/erkamyaman/rust-anything/discussions/1508"><img width="224" height="44" src="assets/recognition-fastened/rust-anything.svg" alt="Rust Anything: Contributor"></a>
 </p>
 
 <h3 align="center">Release credits and DEV milestones</h3>
