@@ -58,6 +58,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 <p align="center">
   <a href="https://github.com/erkamyaman/rust-anything/discussions/1508"><img width="224" height="44" src="assets/recognition-fastened/rust-anything.svg" alt="Rust Anything: Contributor"></a>
+  <a href="https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md"><img width="224" height="44" src="assets/recognition-fastened/crabbyfiles.svg" alt="CrabbyFiles: listed contributor · PR #970 merged"></a>
 </p>
 
 <h3 align="center">Release credits and DEV milestones</h3>
@@ -97,6 +98,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ### Recent upstream contributions
 
+- **CrabbyFiles** lists Eddy as a contributor for [PR #970](https://github.com/crabbyfiles/crabbyfiles/pull/970), a merged Rust editor regression-test contribution comparing branching undo against a snapshot model. [Official contributor record](https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md).
 - **Chain-Love — catalog listing:** [#4483](https://github.com/Chain-Love/chain-love/pull/4483) added AliceLabs as a listed provider and UTA Trust API to the security catalog.
 - **tenv — merged:** [#642](https://github.com/tofuutils/tenv/pull/642) added the project's live OpenSSF Best Practices badge to its README.
 - **HostUndo — merged:** [#9](https://github.com/Chandan-yad/hostundo/pull/9) added a collector for selected Linux kernel settings.
