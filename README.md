@@ -53,12 +53,19 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 <p align="center">
   <a href="https://github.com/tdk-landscape/tdk-cli-core/issues/602"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/tdk-hall.svg?v=uniform-20261224" alt="TDK CLI Hall of Fame: 7 kyu · October 2026"></a>
   <a href="https://github.com/aniruddhaadak80/skills#-contributors-2"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/agent-skills.svg?v=uniform-20261224" alt="Agent Skills Directory: Contributors wall"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=uniform-20261224" alt="GitHub contributions: 144 merged PRs · Dec 2026"></a>
+  <a href="https://github.com/TanbirRamim/open-source-radar#contributors"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/open-source-radar.svg?v=20261224" alt="Open Source Radar: listed contributor · PR #227 merged"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/erkamyaman/rust-anything/discussions/1508"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/rust-anything.svg?v=uniform-20261224" alt="Rust Anything: Contributor"></a>
   <a href="https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/crabbyfiles.svg?v=uniform-20261224" alt="CrabbyFiles: listed contributor · PR #970 merged"></a>
+</p>
+
+<h3 align="center">GitHub activity</h3>
+
+<p align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=activity-20261224" alt="GitHub contributions: 154 merged PRs · Dec 2026"></a>
+  <a href="https://github.com/users/eddyflores100-lang/contributions"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/github-activity.svg?v=20261224" alt="GitHub activity: 4,176 contributions in the last year"></a>
 </p>
 
 <h3 align="center">Release credits and DEV milestones</h3>
@@ -81,6 +88,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 - **Flisk Hall of Fame and GitHub membership** follow [PR #951](https://github.com/flisk-sh/flisk/pull/951). Flisk issued an invitation to claim a numbered Founding Contributor badge; **No. 08 of 100** is self-reported from Discord because the public Hall of Fame does not show the assigned number.
 - **TDK CLI Hall of Fame** listed Eddy at **7 kyu** in October 2026.
 - **UseAgent** [credits five contributions in its release notes](https://github.com/useagenthq/useagent/releases), including an accessibility audit and a packaged-app smoke test.
+- **Open Source Radar** lists Eddy in its [official contributors section](https://github.com/TanbirRamim/open-source-radar#contributors) for the Spanish translation of chapter 2 ([#227](https://github.com/TanbirRamim/open-source-radar/pull/227)).
 - **Agent Skills Directory** lists Eddy on its [contributors wall](https://github.com/aniruddhaadak80/skills#-contributors-2).
 
 - **Alethech** is listed in [Awesome Agent Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) and [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers/pull/16284). These are directory listings, not awards.
@@ -92,13 +100,17 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ## Track record · December 2026
 
-- **[144 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang)** as of December 12. Includes contributions in AliceLabs repositories and third-party projects.
+- **[154 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[14 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked December 24. Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
+- **[4,176 contributions in the last year](https://github.com/users/eddyflores100-lang/contributions)**, as displayed by GitHub on December 24. This activity measure includes more than pull requests and does not measure quality, users, or sales.
+- **Nine newly created public repositories** across [Eddy](https://github.com/eddyflores100-lang?tab=repositories) and [AliceLabs LLC](https://github.com/orgs/alicelabs-llc/repositories) since December 12 (UTC). Repository creation is not equivalent to a release.
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
 - **Huella Trace Lab:** a separate observability prototype showing how a booking workflow behaves before and after date validation, with synthetic booking scenarios. [Read the DEV write-up](https://dev.to/edison_flores_6d2cd381b13/dos-prototipos-para-separar-una-demo-de-una-prueba-real-4992).
 
 ### Recent upstream contributions
 
 - **CrabbyFiles** lists Eddy as a contributor for [PR #970](https://github.com/crabbyfiles/crabbyfiles/pull/970), a merged Rust editor regression-test contribution comparing branching undo against a snapshot model. [Official contributor record](https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md).
+- **Cboard — merged:** [#2733](https://github.com/cboard-org/cboard/pull/2733) added accessible names to scanning switches and speech sliders.
+- **Panya Charge — merged:** [#67](https://github.com/CTM-Labs/panya-charge-oss/pull/67) improved keyboard focus and status announcements in the web UI.
 - **Chain-Love — catalog listing:** [#4483](https://github.com/Chain-Love/chain-love/pull/4483) added AliceLabs as a listed provider and UTA Trust API to the security catalog.
 - **tenv — merged:** [#642](https://github.com/tofuutils/tenv/pull/642) added the project's live OpenSSF Best Practices badge to its README.
 - **HostUndo — merged:** [#9](https://github.com/Chandan-yad/hostundo/pull/9) added a collector for selected Linux kernel settings.
@@ -108,6 +120,12 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 - **Prism Platform — merged:** [#554](https://github.com/NovaCode37/Prism-platform/pull/554) added tests for six scan-result endpoints, including access control.
 - **ed25519-cli — under review:** [Published a joint test report](https://codeberg.org/illiliti/ed25519-cli/pulls/1#issuecomment-30145862) for two Codeberg PRs. Three runs confirmed signing and verification with a 32-byte test key; an optimized GCC build issue remains open.
 - **Gaia-X Compliance Wizard — under review:** [!235](https://gitlab.com/gaia-x/lab/wizards/compliance-wizard/-/merge_requests/235) proposes documentation for HSM-backed signing. The CLA bot recorded its approval; maintainer approval and merge are still pending.
+
+## Recent project updates
+
+- **[RepoPulso](https://github.com/alicelabs-llc/repopulso)** · [Public beta v0.3.0-beta.1](https://github.com/alicelabs-llc/repopulso/releases/tag/v0.3.0-beta.1), a repository discovery and community-feedback tool.
+- **[MarketNow](https://github.com/alicelabs-llc/MARKETNOW)** · [#22](https://github.com/alicelabs-llc/MARKETNOW/pull/22) synchronized hosted MCP and Docker version metadata; [#23](https://github.com/alicelabs-llc/MARKETNOW/pull/23) improved the international quickstart.
+- **[MarketNow Trust Relay](https://github.com/eddyflores100-lang/marketnow-trust-relay)** · Isolated challenge prototype for discovery and permission review using synthetic fixtures, not a production service.
 
 ## Project source and demos
 
@@ -128,6 +146,12 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 - [SLOTH](https://github.com/eddyflores100-lang/sloth) · Local agent experiment with signed execution receipts.
 - [BernAudio](https://github.com/eddyflores100-lang/bernaudio) · Browser audio measurement and simulation.
 - [marketnow-mcp](https://www.npmjs.com/package/marketnow-mcp) and [UTA conformance tools](https://www.npmjs.com/package/@marketnow/uta-conformance) · npm packages.
+
+### Public repositories created since December 12
+
+[FloraNova](https://github.com/eddyflores100-lang/floranova) · [MarketNow Trust Relay](https://github.com/eddyflores100-lang/marketnow-trust-relay) · [AliceLabs Turno Editorial](https://github.com/eddyflores100-lang/alicelabs-turno-editorial) · [AliceLabs Monitor](https://github.com/eddyflores100-lang/alicelabs-monitor) · [Farol del Páramo](https://github.com/eddyflores100-lang/farol-del-paramo) · [SMC Agent](https://github.com/eddyflores100-lang/smc-agent) · [AliceLabs Marketing](https://github.com/eddyflores100-lang/alicelabs-marketing) · [Wawow](https://github.com/eddyflores100-lang/wawow) · [RepoPulso](https://github.com/alicelabs-llc/repopulso)
+
+These are repository links, not claims of production readiness or completed launches.
 
 ### Selected merged upstream work
 
