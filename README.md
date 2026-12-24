@@ -32,47 +32,47 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 <h3 align="center">AliceLabs projects</h3>
 
 <p align="center">
-  <a href="https://github.com/NOSAI-Federation/agent-governance-vocabulary/pull/203"><img width="224" height="44" src="assets/recognition-fastened/uta-nosai-matched-224.svg" alt="UTA: ATC/1.0 mapping merged in NOSAI"></a>
-  <a href="https://github.com/roicort/awesome-govtech/pull/3"><img width="224" height="44" src="assets/recognition-fastened/opensam-govtech-matched-224.svg" alt="OpenSAM: listed in Awesome GovTech"></a>
-  <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/alethech.svg?v=icons-2" alt="Alethech: listed in two curated directories"></a>
+  <a href="https://github.com/NOSAI-Federation/agent-governance-vocabulary/pull/203"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-nosai-matched-224.svg?v=uniform-20261224" alt="UTA: ATC/1.0 mapping merged in NOSAI"></a>
+  <a href="https://github.com/roicort/awesome-govtech/pull/3"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/opensam-govtech-matched-224.svg?v=uniform-20261224" alt="OpenSAM: listed in Awesome GovTech"></a>
+  <a href="https://github.com/TeleAI-UAGI/Awesome-Agent-Memory#open-source"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/alethech.svg?v=uniform-20261224" alt="Alethech: listed in two curated directories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="224" height="44" src="assets/recognition-fastened/uta-curated-matched-224.svg" alt="UTA Trust API: Curated service listing"></a>
-  <a href="https://hub.xerj.org/contributors/eddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/xerj.svg?v=icons-2" alt="XERJ Corpus Hub: Indexed contributor"></a>
+  <a href="https://github.com/haoruilee/awesome-agent-native-services/blob/main/services/agent-runtime-and-infrastructure/uta-trust-api.md"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/uta-curated-matched-224.svg?v=uniform-20261224" alt="UTA Trust API: Curated service listing"></a>
+  <a href="https://hub.xerj.org/contributors/eddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/xerj.svg?v=uniform-20261224" alt="XERJ Corpus Hub: Indexed contributor"></a>
 </p>
 
 <h3 align="center">Community and open source</h3>
 
 <p align="center">
-  <a href="https://github.com/NOSAI-Federation"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/nosai-federation.svg?v=icons-2" alt="NOSAI Federation: GitHub organization member"></a>
-  <a href="https://github.com/flisk-sh/flisk/issues/1799"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/flisk-hall.svg?v=icons-2" alt="Flisk Hall of Fame: 7 kyu · 1 merged PR"></a>
-  <a href="https://github.com/flisk-sh/flisk/pull/951#issuecomment-6753332510"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/flisk-founding.svg?v=icons-2" alt="Flisk Founding: No. 08 · self-reported"></a>
+  <a href="https://github.com/NOSAI-Federation"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/nosai-federation.svg?v=uniform-20261224" alt="NOSAI Federation: GitHub organization member"></a>
+  <a href="https://github.com/flisk-sh/flisk/issues/1799"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/flisk-hall.svg?v=uniform-20261224" alt="Flisk Hall of Fame: 7 kyu · 1 merged PR"></a>
+  <a href="https://github.com/flisk-sh/flisk/pull/951#issuecomment-6753332510"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/flisk-founding.svg?v=uniform-20261224" alt="Flisk Founding: No. 08 · self-reported"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/tdk-landscape/tdk-cli-core/issues/602"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/tdk-hall.svg?v=icons-2" alt="TDK CLI Hall of Fame: 7 kyu · October 2026"></a>
-  <a href="https://github.com/aniruddhaadak80/skills#-contributors-2"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/agent-skills.svg?v=icons-2" alt="Agent Skills Directory: Contributors wall"></a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=icons-2" alt="GitHub contributions: 144 merged PRs · Dec 2026"></a>
+  <a href="https://github.com/tdk-landscape/tdk-cli-core/issues/602"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/tdk-hall.svg?v=uniform-20261224" alt="TDK CLI Hall of Fame: 7 kyu · October 2026"></a>
+  <a href="https://github.com/aniruddhaadak80/skills#-contributors-2"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/agent-skills.svg?v=uniform-20261224" alt="Agent Skills Directory: Contributors wall"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=uniform-20261224" alt="GitHub contributions: 144 merged PRs · Dec 2026"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/erkamyaman/rust-anything/discussions/1508"><img width="224" height="44" src="assets/recognition-fastened/rust-anything.svg" alt="Rust Anything: Contributor"></a>
-  <a href="https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md"><img width="224" height="44" src="assets/recognition-fastened/crabbyfiles.svg" alt="CrabbyFiles: listed contributor · PR #970 merged"></a>
+  <a href="https://github.com/erkamyaman/rust-anything/discussions/1508"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/rust-anything.svg?v=uniform-20261224" alt="Rust Anything: Contributor"></a>
+  <a href="https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/crabbyfiles.svg?v=uniform-20261224" alt="CrabbyFiles: listed contributor · PR #970 merged"></a>
 </p>
 
 <h3 align="center">Release credits and DEV milestones</h3>
 
 <p align="center">
-  <a href="https://github.com/floatpane/matcha/releases/tag/v1.1.0"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/matcha-release.svg?v=icons-2" alt="Matcha: New contributor · v1.1.0"></a>
-  <a href="https://github.com/useagenthq/useagent/releases"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/useagent.svg?v=icons-2" alt="UseAgent: 5 release credits"></a>
-  <a href="https://github.com/meetdino/dino/releases/tag/v0.1.10"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dino-release.svg?v=icons-2" alt="Dino: Release credit · v0.1.10"></a>
+  <a href="https://github.com/floatpane/matcha/releases/tag/v1.1.0"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/matcha-release.svg?v=uniform-20261224" alt="Matcha: New contributor · v1.1.0"></a>
+  <a href="https://github.com/useagenthq/useagent/releases"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/useagent.svg?v=uniform-20261224" alt="UseAgent: 5 release credits"></a>
+  <a href="https://github.com/meetdino/dino/releases/tag/v0.1.10"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dino-release.svg?v=uniform-20261224" alt="Dino: Release credit · v0.1.10"></a>
 </p>
 
 <p align="center">
-  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/hacktoberfest.svg?v=icons-2" alt="Hacktoberfest 2026: Completionist"></a>
-  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dev-challenge.svg?v=icons-2" alt="DEV Hacktoberfest: Challenge completed"></a>
-  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dev-writing.svg?v=icons-2" alt="DEV Writing: 8-week streak"></a>
+  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/hacktoberfest.svg?v=uniform-20261224" alt="Hacktoberfest 2026: Completionist"></a>
+  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dev-challenge.svg?v=uniform-20261224" alt="DEV Hacktoberfest: Challenge completed"></a>
+  <a href="https://dev.to/edison_flores_6d2cd381b13"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/dev-writing.svg?v=uniform-20261224" alt="DEV Writing: 8-week streak"></a>
 </p>
 
 - **UTA / NOSAI Federation**: The [ATC/1.0 crosswalk](https://github.com/NOSAI-Federation/agent-governance-vocabulary/pull/203) was merged into NOSAI’s agent governance vocabulary.
