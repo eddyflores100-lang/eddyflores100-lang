@@ -63,7 +63,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 <p align="center">
   <a href="https://gitlab.com/persy/persy/-/merge_requests/23"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/persy-gitlab.svg?v=20261224" alt="Persy: GitLab MR !23 merged"></a>
-  <a href="https://github.com/IgorGanapolsky/ThumbGate/pull/6965"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/thumbgate-credit.svg?v=20261224" alt="ThumbGate: verification report credited in draft PR #6965"></a>
+  <a href="https://github.com/IgorGanapolsky/ThumbGate/pull/6965"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/thumbgate-credit.svg?v=20261224-merged" alt="ThumbGate: independent verification report credited in merged PR #6965"></a>
 </p>
 
 <h3 align="center">GitHub activity</h3>
@@ -114,7 +114,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 ### Recent upstream contributions
 
 - **Persy — GitLab MR merged:** [!23](https://gitlab.com/persy/persy/-/merge_requests/23) added Rust transaction recovery regression tests. GitLab contributions are separate from GitHub counts.
-- **ThumbGate — public report credit:** [draft PR #6965](https://github.com/IgorGanapolsky/ThumbGate/pull/6965) credits Edison Flores (AliceLabs / UTA Shield) for independent Rust receipt-verification findings. The proposed fix is under review, not merged.
+- **ThumbGate — public report credit:** [merged PR #6965](https://github.com/IgorGanapolsky/ThumbGate/pull/6965) credits Edison Flores (AliceLabs / UTA Shield) for independent Rust receipt-verification findings. The maintainer’s fix merged on December 24, 2026; Edison is credited for the report, not as author of the PR.
 
 - **CrabbyFiles** lists Eddy as a contributor for [PR #970](https://github.com/crabbyfiles/crabbyfiles/pull/970), a merged Rust editor regression-test contribution comparing branching undo against a snapshot model. [Official contributor record](https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md).
 - **Cboard — merged:** [#2733](https://github.com/cboard-org/cboard/pull/2733) added accessible names to scanning switches and speech sliders.
