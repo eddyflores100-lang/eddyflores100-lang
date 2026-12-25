@@ -12,7 +12,7 @@ I’m the founder of **AliceLabs LLC**. I build software that turns messy inputs
 | --- | --- | --- |
 | Check an agent’s signed evidence | [Universal Trust Adapter](https://github.com/alicelabs-llc/universal-trust-adapter) | Public specifications, conformance vectors, and a [reproducible attribution case](https://github.com/orgs/NOSAI-Federation/discussions/14#discussioncomment-20407747) |
 | Make sense of a federal solicitation | [OpenSAM](https://github.com/alicelabs-llc/OpenSAM) | A local demo using sample notices, with no API key required |
-| Check links in ecommerce research | [ProdIntel](https://github.com/alicelabs-llc/Scraper) | A no-key source checker and a local example for comparing two domains |
+| Check links in ecommerce research | [ProdIntel (Scraper)](https://github.com/alicelabs-llc/Scraper) | AliceLabs organization repository; a no-key source checker and a local example for comparing two domains |
 | Explore time-series ML in the browser | [Vigía ML](https://github.com/alicelabs-llc/vigia-ml) | Forecasts, anomaly detection and fault classification on simulated telemetry |
 
 If a project is useful, star **that repo** to find it again, open an issue with a reproducible example, or send a PR. For client work, [contact AliceLabs](https://alicelabs.site) to coordinate asynchronously.
