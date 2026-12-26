@@ -114,7 +114,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 ### Recent upstream contributions
 
 - **Persy — GitLab MR merged:** [!23](https://gitlab.com/persy/persy/-/merge_requests/23) added Rust transaction recovery regression tests. GitLab contributions are separate from GitHub counts.
-- **ThumbGate — public report credit:** [merged PR #6965](https://github.com/IgorGanapolsky/ThumbGate/pull/6965) credits Edison Flores (AliceLabs / UTA Shield) for independent Rust receipt-verification findings. The maintainer’s fix merged on December 24, 2026; Edison is credited for the report, not as author of the PR.
+- **ThumbGate — public report credit:** [merged PR #6965](https://github.com/IgorGanapolsky/ThumbGate/pull/6965) credits Edison Flores (AliceLabs / UTA Shield) for independent Rust receipt-verification findings. The maintainer’s fix merged on December 24, 2026; Edison is credited for the report, not as author of the PR. A second maintainer-authored [merged PR #6997](https://github.com/IgorGanapolsky/ThumbGate/pull/6997) adds the AliceLabs conformance regression vector to the offline AER-1 verifier tests, with explicit credit to Edison Flores (AliceLabs LLC).
 
 - **CrabbyFiles** lists Eddy as a contributor for [PR #970](https://github.com/crabbyfiles/crabbyfiles/pull/970), a merged Rust editor regression-test contribution comparing branching undo against a snapshot model. [Official contributor record](https://github.com/crabbyfiles/crabbyfiles/blob/main/CONTRIBUTORS.md).
 - **Cboard — merged:** [#2733](https://github.com/cboard-org/cboard/pull/2733) added accessible names to scanning switches and speech sliders.
