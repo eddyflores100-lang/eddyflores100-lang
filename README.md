@@ -106,13 +106,15 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ## Track record · December 2026
 
-- **[159 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[15 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked December 30, 2026 (43 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
+- **[159 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[17 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked December 30, 2026 (43 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
 - **[4,176 contributions in the last year](https://github.com/users/eddyflores100-lang/contributions)**, as displayed by GitHub on December 24. This activity measure includes more than pull requests and does not measure quality, users, or sales.
 - **Nine newly created public repositories** across [Eddy](https://github.com/eddyflores100-lang?tab=repositories) and [AliceLabs LLC](https://github.com/orgs/alicelabs-llc/repositories) since December 12 (UTC). Repository creation is not equivalent to a release.
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
 - **Huella Trace Lab:** a separate observability prototype showing how a booking workflow behaves before and after date validation, with synthetic booking scenarios. [Read the DEV write-up](https://dev.to/edison_flores_6d2cd381b13/dos-prototipos-para-separar-una-demo-de-una-prueba-real-4992).
 
 ### Recent upstream contributions
+
+- **Mycel — open for review:** [#92](https://github.com/MycelLayer/Mycel/pull/92) adds CLI regression coverage for preserving warning summaries in strict text mode. The contribution is submitted, not yet merged.
 
 - **JJ Core — merged:** [#321](https://github.com/jj-chain/jj-core/pull/321) added Rust regression coverage for leading-zero bit boundaries: 17 fixed hashes, 68 assertions, three focused tests passing; a deliberately introduced regression was detected and reverted. Merged December 29, 2026 (Ecuador time).
 - **RocketMQ Rust — merged:** [#16530](https://github.com/mxsm/rocketmq-rust/pull/16530) corrected `BrokerAddrTable` complexity documentation based on the actual implementation; two targeted tests, Rustdoc and architecture checks passed. Documentation-only, no performance improvement claimed. Merged December 29, 2026 (Ecuador time).
