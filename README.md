@@ -106,7 +106,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ## Track record · December 2026
 
-- **[160 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[17 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked December 30, 2026 (44 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
+- **[160 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[18 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked December 30, 2026 (44 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
 - **[4,176 contributions in the last year](https://github.com/users/eddyflores100-lang/contributions)**, as displayed by GitHub on December 24. This activity measure includes more than pull requests and does not measure quality, users, or sales.
 - **Nine newly created public repositories** across [Eddy](https://github.com/eddyflores100-lang?tab=repositories) and [AliceLabs LLC](https://github.com/orgs/alicelabs-llc/repositories) since December 12 (UTC). Repository creation is not equivalent to a release.
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
@@ -114,6 +114,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ### Recent upstream contributions
 
+- **Blood Bank — open for review:** [#13](https://github.com/arxhr007/blood-bank/pull/13) preserves original whitespace after finite explicit tab stops in `bunexpand`, matching GNU `unexpand`. Blood 0.0.25 VM: 16/16 tests passed, including 300 seeded differential cases; compiler check passed. Native CI and full integration validation remain pending.
 - **Blood Anything — open for review:** [#14](https://github.com/lw-xiong/blood-anything/pull/14) corrects Python source encoding during discovery, recording and drafting (UTF-8 BOM and PEP 263). Ten targeted tests passed on each of Python 3.11 and 3.14; seven generated replay tests passed on the Blood 0.0.28 VM. Native CI is pending.
 - **Mycel — merged:** [#92](https://github.com/MycelLayer/Mycel/pull/92) adds CLI regression coverage for preserving warning summaries in strict text mode; 30 tests passed in the focused suite. Merged December 30, 2026 (Ecuador time).
 
