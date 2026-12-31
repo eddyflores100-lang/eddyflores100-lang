@@ -70,7 +70,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 <h3 align="center">GitHub activity</h3>
 
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=activity-20261230" alt="GitHub contributions: 159 merged PRs · Dec 2026"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=activity-20261230b" alt="GitHub contributions: 160 merged PRs · Dec 2026"></a>
   <a href="https://github.com/users/eddyflores100-lang/contributions"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/github-activity.svg?v=20261224" alt="GitHub activity: 4,176 contributions in the last year"></a>
 </p>
 
@@ -106,7 +106,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ## Track record · December 2026
 
-- **[159 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[17 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked December 30, 2026 (43 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
+- **[160 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[17 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked December 30, 2026 (44 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
 - **[4,176 contributions in the last year](https://github.com/users/eddyflores100-lang/contributions)**, as displayed by GitHub on December 24. This activity measure includes more than pull requests and does not measure quality, users, or sales.
 - **Nine newly created public repositories** across [Eddy](https://github.com/eddyflores100-lang?tab=repositories) and [AliceLabs LLC](https://github.com/orgs/alicelabs-llc/repositories) since December 12 (UTC). Repository creation is not equivalent to a release.
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
@@ -114,7 +114,8 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ### Recent upstream contributions
 
-- **Mycel — open for review:** [#92](https://github.com/MycelLayer/Mycel/pull/92) adds CLI regression coverage for preserving warning summaries in strict text mode. The contribution is submitted, not yet merged.
+- **Blood Anything — open for review:** [#14](https://github.com/lw-xiong/blood-anything/pull/14) corrects Python source encoding during discovery, recording and drafting (UTF-8 BOM and PEP 263). Ten targeted tests passed on each of Python 3.11 and 3.14; seven generated replay tests passed on the Blood 0.0.28 VM. Native CI is pending.
+- **Mycel — merged:** [#92](https://github.com/MycelLayer/Mycel/pull/92) adds CLI regression coverage for preserving warning summaries in strict text mode; 30 tests passed in the focused suite. Merged December 30, 2026 (Ecuador time).
 
 - **JJ Core — merged:** [#321](https://github.com/jj-chain/jj-core/pull/321) added Rust regression coverage for leading-zero bit boundaries: 17 fixed hashes, 68 assertions, three focused tests passing; a deliberately introduced regression was detected and reverted. Merged December 29, 2026 (Ecuador time).
 - **RocketMQ Rust — merged:** [#16530](https://github.com/mxsm/rocketmq-rust/pull/16530) corrected `BrokerAddrTable` complexity documentation based on the actual implementation; two targeted tests, Rustdoc and architecture checks passed. Documentation-only, no performance improvement claimed. Merged December 29, 2026 (Ecuador time).
