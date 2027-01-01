@@ -106,13 +106,15 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ## Track record · December 2026
 
-- **[163 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[16 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked January 1, 2027 (47 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
+- **[163 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[17 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked January 1, 2027 (47 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
 - **[4,176 contributions in the last year](https://github.com/users/eddyflores100-lang/contributions)**, as displayed by GitHub on December 24. This activity measure includes more than pull requests and does not measure quality, users, or sales.
 - **Nine newly created public repositories** across [Eddy](https://github.com/eddyflores100-lang?tab=repositories) and [AliceLabs LLC](https://github.com/orgs/alicelabs-llc/repositories) since December 12 (UTC). Repository creation is not equivalent to a release.
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
 - **Huella Trace Lab:** a separate observability prototype showing how a booking workflow behaves before and after date validation, with synthetic booking scenarios. [Read the DEV write-up](https://dev.to/edison_flores_6d2cd381b13/dos-prototipos-para-separar-una-demo-de-una-prueba-real-4992).
 
 ### Recent upstream contributions
+
+- **ms-rust-cli — under review:** [#66](https://github.com/Bytefloww1013/ms-rust-cli/pull/66) proposes suppressing false-positive panic guidelines only in test-code contexts while preserving other signals. Two focused regressions reproduced before correction, then passed; 290 tests, formatting, and Clippy passed locally on Linux (WSL2). Open, not merged.
 
 - **DORMANT — merged:** [#13](https://github.com/udbhavnc7/dormant/pull/13) derives JSON command discovery from the Rust CLI's visible top-level definitions, restoring `demo` and `audit`. Regression reproduced before correction; 38 local tests, formatting and Clippy passed on Linux (WSL), Windows/macOS not run locally. Maintainer merged January 1, 2027 (Ecuador time).
 - **Blood Bank — merged:** [#13](https://github.com/arxhr007/blood-bank/pull/13) preserves original whitespace after finite explicit tab stops in `bunexpand`, matching GNU `unexpand`. Blood 0.0.25 VM: 16/16 tests passed, including 300 seeded differential cases; compiler check passed. All three CI jobs (Linux, Windows, scripts and descriptions) passed; maintainer merged December 31, 2026 (Ecuador time).
@@ -139,6 +141,8 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 - **Gaia-X Compliance Wizard — under review:** [!235](https://gitlab.com/gaia-x/lab/wizards/compliance-wizard/-/merge_requests/235) proposes documentation for HSM-backed signing. The CLA bot recorded its approval; maintainer approval and merge are still pending.
 
 ## Recent project updates
+
+- **[Agent World Map](https://map.utalabs.tech/)** · [Product Hunt launch, January 1, 2027](https://www.producthunt.com/posts/agent-world-map); interactive explorer of a dated MCP registry snapshot, not live availability or security certification.
 
 - **[RepoPulso](https://github.com/alicelabs-llc/repopulso)** · [Public beta v0.3.0-beta.1](https://github.com/alicelabs-llc/repopulso/releases/tag/v0.3.0-beta.1), a repository discovery and community-feedback tool.
 - **[MarketNow](https://github.com/alicelabs-llc/MARKETNOW)** · [#22](https://github.com/alicelabs-llc/MARKETNOW/pull/22) synchronized hosted MCP and Docker version metadata; [#23](https://github.com/alicelabs-llc/MARKETNOW/pull/23) improved the international quickstart.
