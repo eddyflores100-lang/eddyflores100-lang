@@ -70,7 +70,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 <h3 align="center">GitHub activity</h3>
 
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=activity-20270101-0110" alt="GitHub contributions: 163 merged PRs · Jan 2027"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/merged-prs.svg?v=activity-20270102-0010" alt="GitHub contributions: 166 merged PRs · Jan 2027"></a>
   <a href="https://github.com/users/eddyflores100-lang/contributions"><img width="224" height="44" src="https://raw.githubusercontent.com/eddyflores100-lang/eddyflores100-lang/main/assets/recognition-fastened/github-activity.svg?v=20261224" alt="GitHub activity: 4,176 contributions in the last year"></a>
 </p>
 
@@ -106,7 +106,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ## Track record · December 2026
 
-- **[163 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[18 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked January 1, 2027 (47 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
+- **[166 merged public PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aeddyflores100-lang+is%3Apublic)** and **[17 open public PRs](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Aeddyflores100-lang+is%3Apublic)**, checked January 2, 2027 (48 merged upstream PRs across third-party repositories). Includes AliceLabs repositories and third-party projects; an open PR is not an accepted contribution.
 - **[4,176 contributions in the last year](https://github.com/users/eddyflores100-lang/contributions)**, as displayed by GitHub on December 24. This activity measure includes more than pull requests and does not measure quality, users, or sales.
 - **Nine newly created public repositories** across [Eddy](https://github.com/eddyflores100-lang?tab=repositories) and [AliceLabs LLC](https://github.com/orgs/alicelabs-llc/repositories) since December 12 (UTC). Repository creation is not equivalent to a release.
 - **Casa Huella:** published an English booking demo; date lookup and the reception view can be tried live.
@@ -114,7 +114,7 @@ If a project is useful, star **that repo** to find it again, open an issue with 
 
 ### Recent upstream contributions
 
-- **Wavebody — under review:** [#7](https://github.com/cmccomb/wavebody/pull/7) adds a test-only WAMIT writer regression for five invalid reference lengths and verifies empty output. 24 local tests passed, including doctest; formatting and Clippy passed. One pre-existing ignored test; cross-platform CI pending. Open, not merged.
+- **Wavebody — merged:** [#7](https://github.com/cmccomb/wavebody/pull/7) adds a test-only WAMIT writer regression for five invalid reference lengths and verifies empty output. 24 local tests passed, including doctest; formatting and Clippy passed. One pre-existing ignored test; merged by the maintainer on January 1, 2027; five CI checks passed.
 - **ms-rust-cli — under review:** [#66](https://github.com/Bytefloww1013/ms-rust-cli/pull/66) proposes suppressing false-positive panic guidelines only in test-code contexts while preserving other signals. Two focused regressions reproduced before correction, then passed; 290 tests, formatting, and Clippy passed locally on Linux (WSL2). Open, not merged.
 
 - **DORMANT — merged:** [#13](https://github.com/udbhavnc7/dormant/pull/13) derives JSON command discovery from the Rust CLI's visible top-level definitions, restoring `demo` and `audit`. Regression reproduced before correction; 38 local tests, formatting and Clippy passed on Linux (WSL), Windows/macOS not run locally. Maintainer merged January 1, 2027 (Ecuador time).
